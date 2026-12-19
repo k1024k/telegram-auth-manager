@@ -1,0 +1,31 @@
+.idea
+_bin/*
+
+*-fuzz.zip
+/cmd/gotdecho/gotdecho
+
+*.out
+
+# Temporary package of gen handlers compile test.
+gen/_handlers_compile*
+
+# --- local internal docs ---
+HANDOFF.md
+
+# --- local runtime / generated artifacts (added 2026-12-05) ---
+*.exe
+.bin/
+.gocache/
+core-server/.gocache/
+*.log
+probe.log
+core-server/cache/
+core-server/tdata/
+core-server/desktop-sessions/
+core-server/sessions/
+*.session
+core-server/apns-cert/
+core-server/apple-apns-courier/
+
+dist/
+.release-test/
